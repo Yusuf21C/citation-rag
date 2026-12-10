@@ -4,10 +4,10 @@ Local retrieval-augmented question answering with ranked passages, source IDs an
 
 ## Run the example and checks
 
-Requires Node.js 20 or later. No dependencies or API key are needed.
+Requires Python 3.11 or later. No dependencies or API key are needed.
 
 ```sh
-node example.mjs
+python main.py
 ```
 
 The example exits with a nonzero status if an assertion fails and otherwise prints sample JSON.
